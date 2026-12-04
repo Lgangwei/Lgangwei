@@ -10,4 +10,4 @@ I work on robot learning for dexterous manipulation, with interests in hand reta
 - Hand retargeting
 - Vision-language-action models
 
-[Academic homepage](https://lgangwei46-png.github.io/) · [LinkedIn](https://www.linkedin.com/in/gangwei-li)
+[Academic homepage](https://lgangwei.github.io/) · [LinkedIn](https://www.linkedin.com/in/gangwei-li)
